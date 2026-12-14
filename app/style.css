@@ -406,3 +406,5 @@ html[style*="--lsc-text-scale: 2"] .layout,
 html[style*="--lsc-text-scale: 2"] .pane {
   grid-template-columns: 100%;
 }
+
+.media-note { margin: 0.35rem 0.75rem; font-size: 0.9em; }

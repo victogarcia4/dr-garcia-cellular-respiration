@@ -112,9 +112,11 @@ function mode(reduce) {
   next.preload = "metadata";
   next.volume = player.volume;
   next.muted = player.muted;
+  next.defaultPlaybackRate = player.playbackRate;
   next.playbackRate = player.playbackRate;
   next.currentTime = t;
   player = next;
+  mediaStatus("");
   video.hidden = reduce;
   $("still").hidden = !reduce;
   press($("motion"), reduce);
@@ -126,12 +128,40 @@ $("motion").onclick = () => mode(player === video);
 document.addEventListener("lsc-accessibility-change", (e) =>
   mode(e.detail.reduceMotion),
 );
+function mediaStatus(message) {
+  const status = $("media-status");
+  status.hidden = !message;
+  status.textContent = message;
+}
 mode(window.LSCAccessibility?.prefersReducedMotion() || false);
 for (const el of [sound, video]) {
   for (const ev of ["play", "timeupdate", "pause", "ended", "seeked"])
     el.addEventListener(ev, () => {
       if (el === player) update();
     });
+  let bufferNotice;
+  const clearBufferNotice = () => {
+    clearTimeout(bufferNotice);
+    if (el === player) mediaStatus("");
+  };
+  el.addEventListener("waiting", () => {
+    clearTimeout(bufferNotice);
+    if (el !== player || el.paused) return;
+    bufferNotice = setTimeout(() => {
+      if (el === player && !el.paused && el.readyState < 3) {
+        mediaStatus(el === video
+          ? "Buffering. Try Still frames + audio or download the video."
+          : "Buffering audio. You can download the audio or open the transcript.");
+      }
+    }, 1200);
+  });
+  for (const event of ["playing", "pause", "ended", "emptied"]) {
+    el.addEventListener(event, clearBufferNotice);
+  }
+  el.addEventListener("error", () => {
+    clearTimeout(bufferNotice);
+    if (el === player) mediaStatus("Media could not load. Try a download or the transcript.");
+  });
   el.onplay = () => experiment.pause();
   el.onratechange = () => {
     if (el === player) {

@@ -82,3 +82,13 @@ For local HTTP preview run `python production/preview.py` and visit [the local s
 7AB8C7C5A141CF6395185DD6A06B64B94EF3A9B3A19344D82C644EF942C0FBDA  Video/Cellular Respiration.mp4
 4E80731100819898AF3B25C14F999F1FDB75056DAC906C999651D31F196A63E6  app/media/respiration.mp4
 ~~~
+
+## Low-data playback build
+
+- Default 720p: `app/media/respiration-low-data.mp4` (19232612 bytes, SHA-256 `915910c24f84dd401186ac8f6161f28397be493e3fbb82f421ac389e334d4bdb`). Original preserved as a download.
+- Still frames + audio: `app/media/respiration-narration.m4a` (1139043 bytes, SHA-256 `bd3c35e3035de3be359ac9cee2acbfe44fc765adae7162a9ba4ff5cc81b7a68a`).
+- Caption file, frame cadence and chapter timing unchanged. Regenerate with `python production/low-data.py` after packaging.
+
+## Student-facing written readings
+
+- [OpenStax 24.2 Carbohydrate Metabolism](https://openstax.org/books/anatomy-and-physiology-2e/pages/24-2-carbohydrate-metabolism)
