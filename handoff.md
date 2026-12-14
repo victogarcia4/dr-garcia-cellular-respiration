@@ -1,5 +1,24 @@
 # Cellular Respiration handoff
 
+## Six-lesson navigation · December 14, 2026
+
+[Production](https://dr-garcia-cellular-respiration.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-cellular-respiration)
+
+[Chapter 4 Metabolism](https://dr-garcia-chapter-4.netlify.app/) lists five lessons including [DNA Replication](https://dr-garcia-dna-replication.netlify.app/). [Cell Cycle](https://dr-garcia-cell-cycle.netlify.app/) belongs to Chapter 3. Each lesson header links to the other five lessons and the Chapter 4 home. The current page is marked.
+
+The instructor portrait is 30% smaller in both dimensions in the footer (4.9 rem) and closing credits (161 pixels at 1080p). The earlier master and web video are backed up locally under `production/cache/credit-update`. Audio and subtitle stream contents, frame counts and timing were checked against the originals. The current master and upload ZIP stay local. The repository contains the 720p web video and source.
+
+| Current file | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `Video/Cellular Respiration.mp4` | 192,195,407 | `94476b49cf410bf8c9bbb2f19c950f5dc0cd0f87ca4e274a74a24f2db39d8c06` |
+| `app/media/respiration.mp4` | 67,358,930 | `4b1bf644c57b301e9ddc425224ccf854fe591f2fb40503567d2061ad56800ddb` |
+
+The `cellular-respiration-netlify.zip` archive was rebuilt and checked against the app files. Chrome checks covered link targets, keyboard focus, a 320 to 1366 pixel viewport range, 200% text, extra letter spacing and high contrast. Human review of the science, speech, captions, screen reader behavior and physical mobile devices remains open.
+
+## Previous releases
+
+The following records describe earlier versions. Use the file sizes, checksums and navigation above for this release.
+
 ## Chapter 4 update · December 14, 2026
 
 [Production](https://dr-garcia-cellular-respiration.netlify.app/) · [Verified deployment](https://6b20226a2a0dc8ae3cdf6ddb--dr-garcia-cellular-respiration.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-cellular-respiration)
