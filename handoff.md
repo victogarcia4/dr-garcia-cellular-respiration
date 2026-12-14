@@ -1,0 +1,55 @@
+# Cellular Respiration handoff
+
+Prepared December 13, 2026 for Dr. Victor Garcia Martinez, MSN-FNP, RN, Associate Professor, Lone Star College-North Harris.
+
+## Files and delivery
+
+- Open **Video/Cellular Respiration.mp4** for the local 1920 × 1080 master. It runs 2 minutes 35 seconds with 3,717 frames at 24 fps, H.264 video, mono AAC narration, selectable English text and nine chapters including credits. Its size is 192,225,206 bytes. The Video folder also has a sidecar VTT and descriptive text transcript.
+- Open **app/index.html** for the self-contained study app. The GitHub copy includes **app/media/respiration.mp4**, a 1280 × 720 fast-start encode of the same program (67,413,090 bytes). Web captions are a separate WebVTT track. The player also displays the current sentence below the video. When opened directly from disk in Chrome, a local caption fallback uses the 30 narrated sentences.
+- [Repository](https://github.com/victogarcia4/dr-garcia-cellular-respiration) uses main. The local master exceeds the ordinary GitHub file limit, so the repo contains the web encode and production scripts. Keep the Video folder with the local project or back it up separately. Course originals, the supplied skill package, raw structure downloads, model weights and intermediate renders are excluded from Git.
+- Netlify can serve the repository root using netlify.toml with publish directory **app** and no build command. For a manual deployment, the app folder contains the complete site. No Netlify deployment was requested or performed. Verify range requests, captions and media playback on the eventual host.
+
+## Instructional decisions
+
+The outline and slides teach traditional ATP accounting. The film uses about 30–32 ATP in a human cell. The app explains the 36-ATP course estimate and shuttle dependence. Faculty should confirm the preferred assessment convention before assigning it. The film follows the aerobic pathway. The low-oxygen activity explains why reducing pyruvate to lactate permits glycolysis to continue.
+
+The visual is an original 3D teaching model with depth, lighting and reconstructed molecular geometry. The cutaway simplifies anatomy and kinetics for teaching. Gold markers count carbons, without depicting all atoms, bonds or isotope fate. Phosphates on ATP appear violet. The protein views show a membrane in section with matrix below. Amber protons move up through pumps and down through synthase. Turquoise points summarize electron transfers. The path omits intermediate carriers and complex II. Carbon counts and reaction totals appear in text. The rotor motion is illustrative.
+
+## Source trail
+
+- Supplied Ch 04.docx.doc.md, section 4.4, and Shier_Holes_HumanA&P_15e_Chap004_PPT.pptx, slides 17–29, guided the sequence and vocabulary. Chapter 3 and 4 Cells and Metabolism.pdf, p. 15, supplied the organelle and muscle context.
+- [Alberts et al., The Mitochondrion](https://www.ncbi.nlm.nih.gov/books/NBK26894/) explains electron transport, chemiosmosis and yield. [Mookerjee et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5409486/) discuss cytosolic shuttles and yield assumptions.
+- Gemmi reads the alpha-carbon coordinates of RCSB PDB [1U0F](https://www.rcsb.org/structure/1U0F) and [1CTS](https://www.rcsb.org/structure/1CTS) for enzyme context, [5GUP](https://www.rcsb.org/structure/5GUP) for the porcine respiratory supercomplex, and [5FIJ](https://www.rcsb.org/structure/5FIJ) for bovine ATP synthase. The renderer separates complexes I, III and IV and colors subunits for clarity. The coordinate sets represent several mammalian species.
+- Kokoro v1.0 ONNX used voice af_heart, en-us, speed 1.02. The instructor image and campus logo came from the supplied Lone Star teaching assets. No endorsement, institutional approval or rights transfer is implied.
+
+## Rebuild on Windows
+
+The static site runs without a build. Re-rendering requires Python 3.12, a working OpenGL 3.3 context, local Segoe UI fonts, network access for the first RCSB downloads and the Kokoro model files. The original render used the Intel Arc GPU with ModernGL. Goo specializes in whole-cell and tissue simulation. This project uses a custom OpenGL renderer to animate individual protein subunits and molecular markers. There is no Blender file.
+
+1. Install the packages in production/requirements.txt in a Python environment. Set KOKORO_DIR to the folder containing kokoro-v1.0.onnx and voices-v1.0.bin. These weights are not needed for playback.
+2. Run the following commands from the project root. The final step replaces both video exports. Preserve an earlier master first if needed.
+
+~~~powershell
+python -X utf8 production/voice.py
+python -X utf8 production/movie.py
+python -X utf8 production/movie.py render
+python -X utf8 production/package.py
+~~~
+
+The first step creates cache/scenes.json under production and writes app/data.js, caption cues and case audio. The second produces sample frames in production/cache. The third renders a silent 1080p movie. The last combines audio, chapters and subtitles, then creates the web video and stills. If editing the script, check hard-coded visual timing in movie.py, review links and descriptions in study.js, and update both text transcripts. Clear or rename cached utterances if changing the voice model or speed.
+
+For local HTTP preview run `python production/preview.py` and visit [the local site](http://127.0.0.1:4481/). Only app is served.
+
+## Verification
+
+- FFmpeg decoded both video and audio streams completely in each MP4 with exit code zero. Confirmed resolution, frame count, duration, embedded master subtitles and chapters. Inspected representative renders, sampled the narration, and checked the 34 WebVTT cues load.
+- Chrome via Playwright passed play/pause, eight chapter seeks, speed, transcript seeking, caption activation, still-frame listening, five structure selections, all three experiment recordings, practice feedback, full score, reset, shortcut disabling, Alt+A, preference persistence, reset and OS reduced motion. Direct file playback and its 30 caption cues also passed. No page exceptions or HTTP errors were observed during the final run.
+- Checked document width at 320, 390, 768, 1024 and 1440 CSS pixels, plus 320, 390, 768 and 1440 at 200% preference size with extended spacing and high contrast. No horizontal document overflow was detected.
+- Remaining reviews include faculty accuracy and terminology, complete human caption and pronunciation review, assistive technology, physical devices and other browsers. Accessibility is a design target. No accessibility certification is claimed.
+
+## SHA-256
+
+~~~text
+7AB8C7C5A141CF6395185DD6A06B64B94EF3A9B3A19344D82C644EF942C0FBDA  Video/Cellular Respiration.mp4
+4E80731100819898AF3B25C14F999F1FDB75056DAC906C999651D31F196A63E6  app/media/respiration.mp4
+~~~

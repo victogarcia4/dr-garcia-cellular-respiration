@@ -1,0 +1,78 @@
+CELLULAR RESPIRATION
+Created by Dr. Victor Garcia Martinez, MSN-FNP, RN
+Associate Professor
+Lone Star College-North Harris
+US English narration by Kokoro (af_heart)
+
+00:00   Cellular respiration   /   Inside a muscle cell
+
+[Visual] A cutaway mitochondrion floats among fibers. Its inner membrane folds deeply into the organelle.
+
+Every time a muscle fiber contracts, it spends ATP.
+How does a cell turn the energy in one glucose molecule into more ATP?
+Follow the carbon atoms, then watch where the electrons go.
+
+00:13   Glycolysis   /   Cytosol
+
+[Visual] Six gold carbon markers separate into two groups of three. Two ATP are invested and four are produced, leaving two net ATP and two NADH.
+
+In the cytosol, six gold spheres mark the six carbons of glucose.
+The cell invests two ATP to get glycolysis started.
+A series of reactions splits the sugar and forms two molecules of pyruvate.
+Each has three carbons. Four ATP are made, for a net gain of two.
+Two molecules of NADH also carry away electrons.
+
+00:37   Into the mitochondrion   /   Double membrane
+
+[Visual] Two groups of three carbons move into the cutaway. The inner membrane forms cristae around the fluid matrix.
+
+Both pyruvates enter a mitochondrion.
+Inside the smooth outer membrane, the inner membrane folds into ridges called cristae.
+The fluid enclosed by the inner membrane is the matrix.
+
+00:49   Pyruvate oxidation   /   Mitochondrial matrix
+
+[Visual] Two three-carbon groups each release one carbon dioxide. The two remaining carbon pairs acquire coenzyme A.
+
+In the matrix, each pyruvate loses one carbon as carbon dioxide.
+The remaining two-carbon group attaches to coenzyme A, forming acetyl CoA.
+That gives us two acetyl groups and two more NADH per glucose.
+
+01:05   Citric acid cycle   /   Mitochondrial matrix
+
+[Visual] A two-carbon group joins a four-carbon acceptor. Six carbon markers circle an enzyme, two leave as carbon dioxide, and four remain.
+
+One acetyl group joins a four-carbon molecule called oxaloacetate.
+Together they form citrate, with six carbons.
+As the cycle turns, two carbon dioxide molecules leave, and oxaloacetate is regenerated.
+Two turns per glucose yield six NADH, two FADH₂, and the equivalent of two ATP.
+
+01:28   Electron transport   /   Inner membrane
+
+[Visual] Turquoise points move across the proteins from left to right. Amber protons rise through the pumps. At right, oxygen is reduced to water.
+
+Now follow the electrons. NADH and FADH₂ feed them into the respiratory chain.
+As electrons move between proteins, the energy released powers proton pumps.
+Watch the bright protons move from the matrix into the intermembrane space.
+Oxygen accepts the electrons at the end of the chain and combines with protons to form water.
+
+01:51   ATP synthase   /   Inner membrane
+
+[Visual] Amber protons descend through the inner membrane. A rotor turns above the catalytic head in the matrix, where ATP is released.
+
+Protons have built up on one side of the membrane.
+As they flow back toward the matrix through ATP synthase, part of the enzyme spins.
+That rotation changes the shape of catalytic sites in the head.
+The enzyme joins ADP and phosphate, releasing ATP into the matrix.
+
+02:10   The energy yield   /   One glucose molecule
+
+[Visual] A mitochondrion appears beside the typical total yield of 30 to 32 ATP per glucose.
+
+Six carbons leave as carbon dioxide. Oxygen ends up in water.
+Most of the ATP comes from the proton gradient driving ATP synthase.
+In a human cell, the total is typically about 30 to 32 ATP per glucose.
+That ATP can now power another muscle contraction.
+
+02:31   Closing credits
+[Visual] Campus logo and instructor photo with the author credit above. Molecular structures from RCSB PDB.
