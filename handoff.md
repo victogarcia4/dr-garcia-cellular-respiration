@@ -1,5 +1,15 @@
 # Cellular Respiration handoff
 
+## Chapter 4 update · December 14, 2026
+
+[Production](https://dr-garcia-cellular-respiration.netlify.app/) · [Verified deployment](https://6b20226a2a0dc8ae3cdf6ddb--dr-garcia-cellular-respiration.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-cellular-respiration)
+
+Share [Chapter 4 Metabolism](https://dr-garcia-chapter-4.netlify.app/) with students. The header now links to the chapter home and the other three lessons, including [DNA versus RNA](https://dr-garcia-dna-versus-rna.netlify.app/). The current lesson is marked. This release changes navigation only. The original animation and activities are unchanged.
+
+The Desktop folder is `Metabolism`. The refreshed local archive is `cellular-respiration-netlify.zip`. Netlify publishes the app directory through the GitHub connection on main. In Chrome, all four outgoing links and the four incoming routes worked by keyboard. Checked layouts at 320, 390, 768 and 1366 CSS pixels with default settings and with 200% text, expanded spacing and high contrast. Physical-device and assistive-technology review remain open.
+
+## Original production notes
+
 Prepared December 13, 2026 for Dr. Victor Garcia Martinez, MSN-FNP, RN, Associate Professor, Lone Star College-North Harris.
 
 ## Files and delivery
@@ -7,7 +17,7 @@ Prepared December 13, 2026 for Dr. Victor Garcia Martinez, MSN-FNP, RN, Associat
 - Open **Video/Cellular Respiration.mp4** for the local 1920 × 1080 master. It runs 2 minutes 35 seconds with 3,717 frames at 24 fps, H.264 video, mono AAC narration, selectable English text and nine chapters including credits. Its size is 192,225,206 bytes. The Video folder also has a sidecar VTT and descriptive text transcript.
 - Open **app/index.html** for the self-contained study app. The GitHub copy includes **app/media/respiration.mp4**, a 1280 × 720 fast-start encode of the same program (67,413,090 bytes). Web captions are a separate WebVTT track. The player also displays the current sentence below the video. When opened directly from disk in Chrome, a local caption fallback uses the 30 narrated sentences.
 - [Repository](https://github.com/victogarcia4/dr-garcia-cellular-respiration) uses main. The local master exceeds the ordinary GitHub file limit, so the repo contains the web encode and production scripts. Keep the Video folder with the local project or back it up separately. Course originals, the supplied skill package, raw structure downloads, model weights and intermediate renders are excluded from Git.
-- Netlify can serve the repository root using netlify.toml with publish directory **app** and no build command. For a manual deployment, the app folder contains the complete site. No Netlify deployment was requested or performed. Verify range requests, captions and media playback on the eventual host.
+- Netlify serves the repository with publish directory **app** and no build command. The release record above supersedes the original local-only delivery.
 
 ## Instructional decisions
 
